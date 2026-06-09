@@ -81,7 +81,7 @@ A shell loop running Claude Code headless: pull, select, claim, attempt, verify 
 
 ### 4. Coordination format: AISP
 
-The coordination artifacts above are written in AISP, a fixed-alphabet symbolic specification notation (512 symbols of standard formal logic/type theory, deterministic grammar, published validator tooling on npm and crates.io). It is used here for exactly three properties:
+The coordination artifacts above are written in [AISP](https://github.com/bar181/aisp-open-core), a fixed-alphabet symbolic specification notation (512 symbols of standard formal logic/type theory, deterministic grammar, published validator tooling on npm and crates.io). It is used here for exactly three properties:
 
 - **Deterministic parse.** Every well-formed document has a unique AST, so "claimed", "blocked", and "expired" cannot mutate meaning across heterogeneous agents and model versions. Anti-drift is a stated protocol rule, not a hope.
 - **Cheap machine validation.** Gate B runs in milliseconds with no model in the loop, consistent with the git-plus-local-verifier infrastructure budget.
@@ -211,7 +211,7 @@ Run **Phase 0** end-to-end: repo with the swarm contract (validated at Gold tier
 
 ## Appendix A: Coordination-format capability map (AISP)
 
-AISP 5.1 ("AI Symbolic Protocol", `AI_GUIDE.md` in this repository) is the notation chosen for the coordination layer. What it contributes, mapped to where the plan uses it:
+AISP 5.1 ("AI Symbolic Protocol") is the notation chosen for the coordination layer. Source: <https://github.com/bar181/aisp-open-core>; authoritative specification: [AI_GUIDE.md](https://github.com/bar181/aisp-open-core/blob/main/AI_GUIDE.md). What it contributes, mapped to where the plan uses it:
 
 | Capability | What it is | Where the plan uses it |
 |---|---|---|
